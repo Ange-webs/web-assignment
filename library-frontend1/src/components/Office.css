@@ -1,0 +1,54 @@
+.Office-container {
+    max-width: 800px;
+    margin:40px aouto;
+    padding: 0 16px;
+    font-family: Arial, sans-serif;
+}
+
+  .office-search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.Office-message{
+    padding: 10px;
+    background: #eef4ff;
+    border: 1px solid #b9cdf5;
+    border-radius: 4px;
+}
+
+.Office-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.office-table th, .office-table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+.office-table th {
+    background-color: #f2f2f2;
+}
+
+.office-table button {
+    padding: 6px 12px;
+    margin-right: 6px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.office-delete {
+    background: #2d7ff9;
+
+}
+
+.office-delete {
+    background: #d9363e
+}
